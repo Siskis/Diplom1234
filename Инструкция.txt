@@ -1,0 +1,3 @@
+После реконструкции бд обязательно поменяйте 32 строчку
+на это
+=> optionsBuilder.UseSqlServer("Data Source=KOMPUTER\\SQLEXPRESS;Initial Catalog=Shois;Integrated Security=True;Encrypt=False" TrustServerCertificate=True);
